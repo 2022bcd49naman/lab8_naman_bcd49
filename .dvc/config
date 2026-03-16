@@ -1,0 +1,4 @@
+[core]
+    remote = s3remote_bcd49
+['remote "s3remote_bcd49"']
+    url = s3://namanbcd49
