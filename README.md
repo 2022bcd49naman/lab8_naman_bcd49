@@ -88,7 +88,3 @@ git checkout <commit-for-version-1>
 dvc pull
 python src/train.py
 ```
-
-Metrics should match those stored for Version 1.
-
-
